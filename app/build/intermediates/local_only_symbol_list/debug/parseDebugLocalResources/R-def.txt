@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+id errorContainer
+id errorText
+id postBody
+id postSource
+id postTitle
+id progressBar
+id recyclerView
+id retryButton
+id titleText
+layout activity_main
+layout item_post
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string error_generic
+string loading
+string retry
+style Theme.OfflineCache
